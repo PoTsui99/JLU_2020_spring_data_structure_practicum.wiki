@@ -1,0 +1,1 @@
+Welcome to the JLU_2020_spring_data_structure_practicum wiki!
